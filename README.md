@@ -13,9 +13,7 @@ modality.
 
 - **Processed data, fine-tuned sequence models (ChromBPNet, AlphaGenome) and
   SCENIC+ networks:** [Heart Cell Atlas](https://www.heartcellatlas.org/v3)
-- **Raw/processed sequencing data:** EGA accessions 6158 and 6538; ENA accession 7778
-- **External atherosclerosis Visium data:** https://zenodo.org/records/14007461
-- **CardioNav** (AI-powered exploration engine): https://www.heartcellatlas.org/cardionav/
+- **CardioSleuth** (AI-powered exploration engine): https://www.heartcellatlas.org/cardiosleuth/
 
 ## How to read this repository
 
@@ -43,47 +41,6 @@ VisiumHD/    Visium HD (2 µm): bin2cell segmentation, TACCO annotation, transmu
 Xenium/      Xenium in situ: 5K cell-state transfer and image co-registration
 Microscopy/  post-Xenium immunofluorescence: valve macrophage quantification
 ```
-
-## Methods → code map
-
-Each Methods subsection of the paper maps to code as follows. Some methods were run
-with external pipelines or by collaborators and are described in the paper but not
-reproduced here; these are listed as *external / not in repo* for transparency.
-
-| Methods subsection | Location |
-|---|---|
-| Read mapping and donor demultiplexing | `GEX/demux/` |
-| Quality control and preprocessing (RNA) | `GEX/annotation/` (steps 1–8) |
-| Quality control and preprocessing (ATAC) | `ATAC/ArchR/` (steps 1–4) |
-| Single-cell data integration and cell-type annotation | `GEX/annotation/` (inVAE/scVI integration, steps 9–16) |
-| Annotation robustness assessment | `GEX/latent_comparison/` |
-| Variance partitioning of cell state composition | `GEX/variance_partitioning/` |
-| Regional specificity of cell state composition | `GEX/variance_partitioning/` |
-| Cell cycle scoring (in vivo SMC proliferation) | `GEX/RUNX1/cellcycle/` |
-| Gene expression module analysis (Hotspot) | `GEX/hotspot/` |
-| Differential abundance and differential expression (Milo, edgeR) | `GEX/Milo_ageing/` |
-| drug2cell analysis | *external / not in repo (drug2cell package, applied in Scanpy)* |
-| Cell-cell communication analysis (CellPhoneDB) | `GEX/cpdb/` |
-| NOTCH2/NOTCH3 neighbourhood analysis | `GEX/Notch/` |
-| Characterisation of NOVA1-expressing endothelial states | `GEX/NOVA1/` |
-| Motif enrichment analysis (chromVAR) | `ATAC/chromVAR/` |
-| Peak-to-gene linkage | `ATAC/ArchR/9_p2g.r` |
-| Visium spatial analysis (structural annotation, cell2location, niches, OrganAxis) | `VisiumSD/` |
-| Analysis of public atherosclerotic coronary artery data | `VisiumSD/VisiumSD_atherosclerosis/` |
-| Visium HD analysis (bin2cell, TACCO, transmural programmes) | `VisiumHD/` |
-| Xenium spatial analysis (CellTypist 5K, co-registration) | `Xenium/` |
-| Xenium spatial analysis (Baysor, NicheCompass, ENVI, CellChat) | *described in Methods; code not included* |
-| Quantification of macrophages from post-Xenium immunofluorescence | `Microscopy/Valve/` |
-| Gene regulatory network analysis (SCENIC+) | *run separately; eGRN outputs consumed by `ATAC/SNP2CELL/`* |
-| GWAS summary statistics and fine-mapping | `ATAC/Genetics/ASA/preprocess/` |
-| SNP2CELL analysis | `ATAC/SNP2CELL/` |
-| Allele-specific accessibility analysis | `ATAC/Genetics/ASA/` |
-| Variant effect prediction — fine-tuning ChromBPNet | `ATAC/Genetics/chromBPnet_fine_tune/` |
-| Variant scoring with ChromBPNet; nucleotide contribution and motif attribution | `ATAC/Genetics/chromBPNet_apply/` |
-| Variant effect prediction — fine-tuning and scoring AlphaGenome | `ATAC/AlphaGenome/` |
-| CardioNav interactive viewer | *external: https://www.heartcellatlas.org/cardionav/* |
-| RUNX1 manipulation in cultured human VSMCs (reference + mapping) | `GEX/RUNX1/mapping/` |
-| RUNX1 manipulation — single-cell RNA-seq analysis | `GEX/RUNX1/analysis/` |
 
 ## Notes on scope
 
