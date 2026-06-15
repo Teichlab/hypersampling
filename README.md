@@ -13,7 +13,7 @@ modality.
 
 - **Processed data, fine-tuned sequence models (ChromBPNet, AlphaGenome) and
   SCENIC+ networks:** [Heart Cell Atlas](https://www.heartcellatlas.org/v3)
-- **CardioSleuth** (AI-powered exploration engine): https://www.heartcellatlas.org/cardiosleuth/
+- **CardioSleuth** (AI-powered exploration engine): [CardioSleuth]([https://www.heartcellatlas.org/v3](https://www.heartcellatlas.org/cardiosleuth/))
 
 ## How to read this repository
 
