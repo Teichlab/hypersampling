@@ -9,12 +9,6 @@ transcriptomics (Visium, Visium HD, Xenium) and imaging. This repository holds t
 custom code referenced in the paper's Code Availability statement, organised by
 modality.
 
-## Related resources
-
-- **Processed data, fine-tuned sequence models (ChromBPNet, AlphaGenome) and
-  SCENIC+ networks:** [Heart Cell Atlas](https://www.heartcellatlas.org/v3)
-- **CardioSleuth** (AI-powered exploration engine): [CardioSleuth]([https://www.heartcellatlas.org/v3](https://www.heartcellatlas.org/cardiosleuth/))
-
 ## How to read this repository
 
 This is a curated record of analyses carried out over several years by several
